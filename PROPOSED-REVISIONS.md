@@ -48,6 +48,11 @@ Every Claude Code session reads this file first, reviews the **Open** entries wi
 
 <!-- NEW ENTRIES GO DIRECTLY BELOW THIS LINE -->
 
+### 2026-12-16 · Cody · Caveman Chicken Wings (§7.9) · recipe
+**Request:** Make the 2026-12-15 cook the method: Tony's + baking powder 4–5 hr ahead (not overnight); Egg Genius at 360°F (not 400°F), with a full hour to heat-soak the whole ceramic; skin down 25 min, then flip; first wings pulled at about 50–55 min total when deep golden and blistered, paler ones left on and pulled one at a time as they color up.
+**Why:** The last cook (400°F, ~70–90 min) came out a bit too crispy. This one, per Cody: "perfect — maybe just maybe a little longer, but they were perfect."
+**Suggested by chat:** change the heat to 360°F, list 4–5 hr as the working brine window (overnight still fine), set step 4 to 25 min skin down, and reset step 7 to start checking around 45–50 min with color as the pull cue, leaning a few minutes past first golden per his "a little longer."
+
 *(nothing open)*
 
 ## Done

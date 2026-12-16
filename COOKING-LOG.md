@@ -16,6 +16,7 @@ Cody, 2026-09-14: *"I would like you to log dates on when we cook things… like
 
 | Date | What | Who cooked | Status | Verdict |
 |---|---|---|---|---|
+| **2026-12-15** *(Tue)* | [§7.9 Caveman Chicken Wings](codys-cookbook.md#79-caveman-chicken-wings) — 360°F on the Egg, 4–5 hr brine, pulled by color at ~50–55 min | Cody | confirmed | *"Perfect — maybe just maybe a little longer, but they were perfect."* — Cody. Method changes filed as a revision request 2026-12-16. |
 | **2026-09-14** *(Mon)* | [§6.9 Cody's Pulled Pork](codys-cookbook.md#69-codys-pulled-pork) sandwiches + [§7.1 Pulled Pork Street Tacos](codys-cookbook.md#71-pulled-pork-tacos), on **leftover pork** | — | *provisional* — spoken 2026-09-14: *"tonight, we're gonna have pulled pork sandwiches and street tacos… I'm using leftover pork"* | — |
 | **2026-09-13** *(Sun)* | [§8.4 Lemon Chicken Soup with Spinach and Rice](codys-cookbook.md#84-lemon-chicken-soup-with-spinach-and-rice) | — | **skipped** — *"we were too tired, and we didn't get the ingredients"* | — |
 | **2026-09-12** *(Sat)* | [§3 Darcy's Steak](codys-cookbook.md#3-darcys-steak) (reverse sear, 129°F bring-up) + [§11.5 Easy Caulimash](codys-cookbook.md#115-easy-caulimash-keto-mashed-potatoes) + [§5.7 Brussels Sprouts](codys-cookbook.md#57-brussels-sprouts) | Darcy | confirmed | *"Phenomenal. Absolutely phenomenal."* — Cody. This is the night [§T112](codys-cookbook.md#t112-cooking-the-whole-meal--sequencing-several-dishes-and-the-spoken-walkthrough)'s worked example was written from. |

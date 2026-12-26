@@ -1,6 +1,6 @@
 # planner/ — the cookbook, one recipe per file
 
-**Built 2026-12-26 02:54 UTC, on top of commit `d2fb668`.** *(A chat session compares this against the top of `CHANGELOG.md` — if a changelog row is newer than this stamp, the planner hasn't caught up with it yet. See `CHAT.md` §8.)*
+**Built 2026-12-26 02:56 UTC, on top of commit `071069f`.** *(A chat session compares this against the top of `CHANGELOG.md` — if a changelog row is newer than this stamp, the planner hasn't caught up with it yet. See `CHAT.md` §8.)*
 
 **This folder is generated from [`codys-cookbook.md`](../codys-cookbook.md) and is never edited by hand.** The master
 file is the single source of truth (CLAUDE.md §1–§2); this is a derived view of it, rebuilt by

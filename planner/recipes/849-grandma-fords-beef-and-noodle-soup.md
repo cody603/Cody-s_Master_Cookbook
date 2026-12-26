@@ -5,7 +5,7 @@
 
 **From the kitchen of Grandma Ford, and her Grandma Railsback before her.** Transcribed from the family's typed-out copy, given by Cody 2026-12-25. Chuck steak rubbed dark with Kitchen Bouquet, browned hard, simmered until it shreds, then finished with a little tomato juice and hand-rolled egg noodles. Fresh onion and cider vinegar go on top at the table. A family text about the recipe adds: *"The basic recipe is from the Railsbacks but I tweaked it over the years."*
 
-**Where it comes from in the family:** the Railsbacks are on **Tim Ford's** side. Tim is **Vickie Roberts's dad**, and the Railsbacks are **his mother's side of the family** — so for Vickie, it's her paternal grandmother's side. *(Per Cody, 2026-12-25.)*
+**Where it comes from in the family:** **Grandma Ford is Tim Ford's mom**, and Tim is **Vickie Roberts's dad** — so Grandma Ford is Vickie's paternal grandmother, and the Railsbacks are her side of the family. *(Per Cody, 2026-12-25.)*
 
 > **What's the family's and what's the cookbook's.** The ingredients, the order, the technique, the noodle ratios and everything in quotes are the family's. **The recipe gives no amounts for the meat, water, tomato juice, flour or dried seasonings** — it says "till it looks right," "lots," "quite a bit." Amounts marked **≈** are cookbook judgment: a starting picture of a family pot, sized against [§8.33 Mamma's Deer/Beef Stew](833-mammas-deerbeef-stew.md) and, for the flour, against how much 3 eggs plus the milk will take up. The family's own figures replace them the day anyone gives them.
 

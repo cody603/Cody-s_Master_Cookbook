@@ -191,6 +191,7 @@
 | 🟡 [Quiche aux Oignons](recipes/1013-quiche-aux-oignons-onion-quiche.md) 🟩(35 min) 🍽️ | 🔴 [Cajun Seafood Gumbo](recipes/85-cajun-seafood-gumbo-with-andouille-smoked-sausage.md) ❤️ 🟨(60 min) |
 |  | 🟡 [Chicken Gumbo Filé](recipes/828-chicken-gumbo-filé.md) 🟨(60 min) |
 |  | 🟡 [Mrs. McGinn's Seafood Gumbo](recipes/829-mrs-mcginns-seafood-gumbo.md) 🟨(65 min) |
+|  | 🟢 [Grandma Ford's Beef and Noodle Soup](recipes/849-grandma-fords-beef-and-noodle-soup.md) 🟨(70 min) |
 |  | 🟢 [Squash Bisque](recipes/559-squash-bisque.md) 🟥(85 min, incl. 30 grill) ♨︎ |
 |  | 🔴 [Chicken and Andouille Gumbo](recipes/83-chicken-and-andouille-smoked-sausage-gumbo.md) ❤️ 🟥(90 min) |
 |  | 🔴 [Verna's Galimatias](recipes/846-vernas-galimatias.md) 🟥(90 min) |

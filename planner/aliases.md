@@ -42,6 +42,7 @@ Voice transcription mangles names. Match what you heard against the left side, b
 - fried cabbage; cabbage; cabbage and bacon; bacon cabbage → **Fried Cabbage and Bacon** — recipes/118-fried-cabbage-and-bacon.md
 - pork belly; thai basil; jeff's pork belly; geoff's pork belly; pork belly thai basil; pork tie basil; thai basil stir fry → **Geoff's Pork Belly Thai Basil** — recipes/2-geoffs-pork-belly-thai-basil.md
 - fried shrimp; gluten free shrimp; almond flour shrimp → **Gluten-Free Fried Shrimp** — recipes/7152-gluten-free-fried-shrimp.md
+- grandma ford's soup; grandma ford soup; railsback soup; railsbacks soup; beef and noodle soup; beef and noodles; grandma's noodles; grandma's noodle soup → **Grandma Ford's Beef and Noodle Soup** — recipes/849-grandma-fords-beef-and-noodle-soup.md
 - greek salad; goat cheese salad → **Greek Salad with Crumbled Goat Cheese** — recipes/523-greek-salad-with-crumbled-goat-cheese.md
 - grilled asparagus → **Grilled Asparagus** — recipes/541-grilled-asparagus.md
 - cauliflower; grilled cauliflower; oven cauliflower; roasted cauliflower → **Grilled Cauliflower** — recipes/542-grilled-cauliflower.md
